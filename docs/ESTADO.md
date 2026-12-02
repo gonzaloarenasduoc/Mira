@@ -3,11 +3,12 @@
 Este archivo se actualiza al terminar cada sesión de trabajo. Es lo primero que lee el
 asistente del otro integrante para saber qué está en curso y no pisar nada.
 
-**Última actualización:** 16-11-2026
+**Última actualización:** 02-12-2026
 
 ## Fase actual
 
-Fase 2, semana 14, rama `semana-14` (D11). **El backlog completo (30 historias, 105 PF) está
+Fase 3, semana 16, rama `semana-16` (D11): preparación de la defensa final del 9 o 10 de diciembre.
+Las entregas de la Fase 2 se subieron al AVA el 16-11. **El backlog completo (30 historias, 105 PF) está
 implementado e integrado en `main`**: el pull request #33 se integró el 12-11 con la aprobación de
 Joaquín y cerró los issues del Sprint 5 y las épicas E006 a E009. `./mvnw clean verify` sobre `main`:
 219 pruebas, 0 fallas, 0 omitidas. Las semanas 14 y 15 son de pruebas integradas, implantación y
@@ -49,7 +50,7 @@ preparación de la presentación; no se agregan funcionalidades.
     de Diseño.
   - `Fase 2/Evidencias Grupales/`: guía 2.4 renombrada al nombre exacto del docente e informe
     2.6.
-  - `Fase 2/Evidencias Individules/`: diarios 2.1 con el formato
+  - `Fase 2/Evidencias Individuales/`: diarios 2.1 con el formato
     `Apellido_Nombre_2.1_APT122_DiarioReflexionFase2.docx`. El de Joaquín ya está (el mismo entregado
     el 04-10 en la plataforma); falta el de Gonzalo.
 - Diagramas UML en PlantUML en `docs/diagramas/`, con sus imágenes: casos de uso,
@@ -210,9 +211,39 @@ preparación de la presentación; no se agregan funcionalidades.
 
 | Qué | Quién | Rama | Notas |
 |---|---|---|---|
-| Entregas del 16-11: Retrospectiva Semana 13 (acta y video) e Informe final Fase 2 (30%) con la defensa | Gonzalo y Joaquín | `semana-14` | Todo listo, incluida la presentación de la defensa (`Fase 2/Evidencias Grupales/Presentacion_Defensa_Final.pptx`, guion en `docs/guion-defensa.md`). Falta la revisión de ambos (sección 6 del informe y retros) y ensayar |
+| Defensa final (9 o 10 de diciembre) | Gonzalo y Joaquín | `semana-16` | Presentación nueva según el temario del docente (`Fase 3/Evidencias Grupales/Presentación Final del proyecto (Español).pptx`) y guion con la demostración en vivo ensayada (`docs/guion-defensa.md`). Falta que ambos la revisen y la ensayen |
 
 ## Siguiente
+
+**Entrega de documentación y código (sábado 05-12, 13:00), según la guía "Cómo sobrevivir a mi
+Capstone" (02-12):** todo debe estar en GitHub; quien no lo tenga no puede presentar la defensa (ES4).
+En `semana-16` (pull request #38) quedan:
+- `Fase 2/Evidencias Proyecto/Documento 03- Sprint Backlog.docx`, el documento ágil que faltaba, armado
+  desde `docs/sprints/`.
+- `Fase 2/Evidencias Proyecto/Presentación Proyecto.pptx`, copia de la presentación de la Fase 2 donde la
+  ubica la guía.
+- `Fase 3/Evidencias Grupales/Presentación Final del proyecto (Español).pptx`, con el nombre de la guía.
+- `Fase 3/Evidencias Individuales/`: diarios 3.1 de ambos, con la plantilla del docente, redactados a
+  partir de los diarios 1.2 y 2.1 y de la sección 6 del informe final. Cada uno debe revisar el suyo.
+- La carpeta `Evidencias Individules` pasa a `Evidencias Individuales` (Fases 1 y 2) y los archivos
+  individuales de la Fase 1 quedan como `Apellido_Nombre_...`. Los documentos ya entregados que
+  mencionan los nombres anteriores no se modifican.
+- Las retrospectivas de los sprints 4 y 5 dejan de ser borrador al aprobarse el pull request #38.
+- `docs/actas/Acta_Control_de_Avance_2026_10_08.docx`: acta de la Retrospectiva Semana 07, que faltaba en
+  el repositorio. Con ella están las cuatro retrospectivas entregadas en el AVA (semanas 7, 9, 11 y 13).
+Las planillas de evaluación de la Fase 2 y de la Fase 3 no se recibieron por correo (02-12): no hay
+nada que subir mientras el docente no las envíe.
+
+**Defensa final (26-11):** el docente pidió, para la defensa del 9 o 10 de diciembre, 12 minutos de
+presentación con problema, producto, vínculo con el perfil de egreso, vínculo individual con el
+desarrollo profesional, arquitectura y tecnologías, y planificación original con sus cambios y
+lecciones; después, la demostración en vivo de toda la funcionalidad, en máximo 8 minutos, y ambos
+presentan. Observaciones a la presentación anterior: demasiado texto (subtítulos y punteos), la
+demostración en medio de la presentación y un cierre que hablaba de acuerdos con la empresa, que dejó
+de participar. La presentación nueva tiene una idea por lámina, el burndown real contra el plan
+original, el modelo de datos reducido a lo que lo diferencia (multiempresa, historial inmutable y
+estado calculado), el cierre sobre la perseverancia y la demostración al final. Las retrospectivas de
+los sprints 4 y 5 se corrigieron: esas semanas se trabajaron en sesiones conjuntas.
 
 **Observaciones del docente al acta del 19-10 (firmada el 09-11), en curso el 16-11:**
 - Observaciones al avance y Control de Acuerdos los llena el docente: el acta de la semana 13 se
@@ -239,8 +270,7 @@ preparación de la presentación; no se agregan funcionalidades.
 4. Consultar con el docente las categorías que no son equipos físicos (D19).
 5. Pendientes de la matriz que requieren personas: PNF-09 (3 personas ajenas registran un arriendo), PNF-11
    (probar en Firefox y Edge) y PNF-16 (alguien del curso levanta el sistema con el README).
-6. Revisar cada uno su párrafo de la sección 6 del informe final (intereses y proyecciones); se
-   entrega tal como está.
+6. Revisar y ensayar la defensa final con `docs/guion-defensa.md`.
 
 ## Bloqueado
 
