@@ -82,14 +82,10 @@ cd mira
 # 2. Crear la base de datos
 createdb mira        # o mediante pgAdmin
 
-# 3. Configurar las variables de entorno
-cp .env.example .env
-# Editar .env con las credenciales de la base de datos local
-
-# 4. Compilar y ejecutar las pruebas
+# 3. Compilar y ejecutar las pruebas
 ./mvnw clean verify          # Windows: mvnw.cmd clean verify
 
-# 5. Levantar la aplicación
+# 4. Levantar la aplicación
 ./mvnw spring-boot:run
 ```
 
@@ -110,8 +106,7 @@ wrapper de Maven.
 ```bash
 git clone https://github.com/<usuario>/mira.git
 cd mira
-cp .env.example .env
-docker compose up -d db
+docker compose -f maquinasVirtuales/docker-compose.yml up -d db
 ./mvnw spring-boot:run          # Windows: .\mvnw.cmd spring-boot:run
 ```
 
@@ -123,12 +118,15 @@ base de datos (D28):
 ```bash
 git clone https://github.com/<usuario>/mira.git
 cd mira
-docker compose up --build       # la primera vez descarga dependencias y tarda unos minutos
+docker compose -f maquinasVirtuales/docker-compose.yml up --build       # la primera vez tarda unos minutos
 ```
 
 La aplicación queda en `http://localhost:8080` con el usuario inicial de más arriba. Los documentos
 adjuntos se guardan en el volumen `mira-uploads` y la base en `mira-db-data`, así que sobreviven a
-`docker compose down`; `docker compose down -v` borra ambos y deja el sistema vacío.
+`docker compose down`; con `down -v` se borran ambos y el sistema queda vacío. Toda la configuración
+de Docker (`docker-compose.yml`, `Dockerfile` y `.env.example`) está en
+[`maquinasVirtuales/`](maquinasVirtuales/README.md); si se quieren otras credenciales para la base, se
+copia `maquinasVirtuales/.env.example` como `maquinasVirtuales/.env`.
 
 > El puerto 5432 debe estar libre: si ya tienes PostgreSQL instalado, detenlo antes o usa la
 > opción A.
@@ -149,8 +147,9 @@ ventas, documentos y capacitaciones), sobre una base vacía: `docs/demo/cargar-d
 | `SPRING_PROFILES_ACTIVE` | Perfil activo | `dev` |
 | `APP_UPLOAD_DIR` | Carpeta de documentos adjuntos | `./uploads` |
 
-> El archivo `.env` lo lee Docker Compose, no la aplicación. `application.yml` trae estos
-> mismos valores por omisión, de modo que clonar y levantar funciona sin configurar nada.
+> El archivo `maquinasVirtuales/.env` lo lee Docker Compose, no la aplicación. `application.yml` trae
+> estos mismos valores por omisión, de modo que clonar y levantar funciona sin configurar nada. Si la
+> base local usa otras credenciales, se definen `DB_URL`, `DB_USER` y `DB_PASSWORD` antes de levantar.
 
 ### Comandos útiles
 
@@ -267,9 +266,19 @@ consolidada por bodega con la fecha de retorno de los equipos arrendados (histor
 
 | Dónde | Qué hay |
 |---|---|
-| `Fase 2/` | Evidencias de la Fase 2: Product Vision, Product Backlog, Definition of Done, Documento de Diseño, guías 2.4 y 2.6 y presentación |
+| `Fase 1/`, `Fase 2/`, `Fase 3/` | Evidencias de cada fase según la guía del docente; los documentos ágiles de la Fase 2 están en `Fase 2/Evidencias Proyecto (version Agil)/` |
+| `src/` | Código fuente (`src/main`) y pruebas automatizadas (`src/test`) |
+| `maquinasVirtuales/` | Configuración de Docker: `docker-compose.yml`, `Dockerfile` y `.env.example` (D28 y D29) |
+| `LICENSE` | Licencia del proyecto: GNU GPL v3 |
 | `Fase 3/` | Presentación de la defensa final |
 | `docs/` | Documentación técnica: modelo de datos, arquitectura, convenciones, decisiones y casos de prueba |
 | `docs/diagramas/` | Diagramas UML en PlantUML |
 | `docs/evidencias/semana-08/`, `semana-09/` | Capturas del sistema funcionando y mediciones |
 | `docs/ESTADO.md` | Qué está terminado, en curso y pendiente |
+
+---
+
+## Licencia
+
+Mira se distribuye bajo la licencia GNU General Public License v3.0. El texto completo está en
+[`LICENSE`](LICENSE).

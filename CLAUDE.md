@@ -76,7 +76,7 @@ distintos. Romper una de estas rompe el trabajo del otro.
 ./mvnw spring-boot:run          # levantar la aplicación
 ./mvnw test                     # pruebas unitarias
 ./mvnw clean verify             # pruebas completas, incluidas las de integración
-docker compose up -d db         # solo la base de datos
+docker compose -f maquinasVirtuales/docker-compose.yml up -d db   # solo la base de datos
 ```
 
 ## Cómo quiero que trabajes

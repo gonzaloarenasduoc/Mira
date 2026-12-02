@@ -46,7 +46,7 @@ en parte (PNF-03 y PNF-11) y 2 están pendientes, porque requieren personas ajen
 | PNF-13 · Caída de la base durante un arriendo | Se congeló la base, se envió un arriendo de dos equipos y se detuvo la base a la fuerza a mitad de la operación. Al restablecerla no había ningún registro parcial | `evidencias/semana-14/pnf/pnf13.txt` | Cumple |
 | PNF-14 · Respaldo y restauración | `pg_dump` y `pg_restore` en un contenedor limpio: las 14 tablas tienen el mismo conteo y los movimientos, la misma huella MD5 | `evidencias/semana-14/pnf/pnf14.txt` | Cumple |
 | PNF-15 · Cobertura ≥ 70 % en servicios | JaCoCo en `./mvnw clean verify`: 84,6 % de líneas | `Demo/Demo_v5.mp4` | Cumple |
-| PNF-16 · Levantar el sistema en < 15 min con el README | Requiere una persona del curso. La opción C del README (`docker compose up --build`) deja todo en un solo comando | — | Pendiente |
+| PNF-16 · Levantar el sistema en < 15 min con el README | Requiere una persona del curso. La opción C del README (`docker compose -f maquinasVirtuales/docker-compose.yml up --build`) deja todo en un solo comando | — | Pendiente |
 
 Los scripts de PNF-03 y PNF-13 están en `docs/evidencias/semana-14/pnf/`. Se ejecutan con Node sobre la aplicación
 levantada con Docker Compose y los datos de `docs/demo`.

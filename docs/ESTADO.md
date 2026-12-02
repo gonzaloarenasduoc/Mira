@@ -3,7 +3,7 @@
 Este archivo se actualiza al terminar cada sesión de trabajo. Es lo primero que lee el
 asistente del otro integrante para saber qué está en curso y no pisar nada.
 
-**Última actualización:** 02-12-2026
+**Última actualización:** 02-12-2026 (estructura del repositorio, D29)
 
 ## Fase actual
 
@@ -215,12 +215,20 @@ preparación de la presentación; no se agregan funcionalidades.
 
 ## Siguiente
 
+**Estructura del repositorio igual al ejemplo del docente (02-12, D29, rama `semana-17`):** `LICENSE`
+(GNU GPL v3), toda la configuración de Docker en `maquinasVirtuales/` y los documentos ágiles en
+`Fase 2/Evidencias Proyecto (version Agil)/`. Los nombres que difieren entre el ejemplo y la guía
+siguen la guía. Probado: la base levanta desde la nueva ubicación con los mismos volúmenes, y el
+contexto de construcción solo lleva `pom.xml` y `src/`. La imagen completa no se pudo construir en
+este entorno porque Docker Hub limitó las descargas (429): conviene que uno de los dos ejecute
+`docker compose -f maquinasVirtuales/docker-compose.yml up --build -d` en su equipo antes del 05-12.
+
 **Entrega de documentación y código (sábado 05-12, 13:00), según la guía "Cómo sobrevivir a mi
 Capstone" (02-12):** todo debe estar en GitHub; quien no lo tenga no puede presentar la defensa (ES4).
 En `semana-16` (pull request #38) quedan:
-- `Fase 2/Evidencias Proyecto/Documento 03- Sprint Backlog.docx`, el documento ágil que faltaba, armado
+- `Fase 2/Evidencias Proyecto (version Agil)/Documento 03- Sprint Backlog.docx`, el documento ágil que faltaba, armado
   desde `docs/sprints/`.
-- `Fase 2/Evidencias Proyecto/Presentación Proyecto.pptx`, copia de la presentación de la Fase 2 donde la
+- `Fase 2/Evidencias Proyecto (version Agil)/Presentación Proyecto.pptx`, copia de la presentación de la Fase 2 donde la
   ubica la guía.
 - `Fase 3/Evidencias Grupales/Presentación Final del proyecto (Español).pptx`, con el nombre de la guía.
 - `Fase 3/Evidencias Individuales/`: diarios 3.1 de ambos, con la plantilla del docente, redactados a
@@ -329,8 +337,10 @@ funcionan.
 - La aplicación **no lee `.env`**: ese archivo es para Docker Compose. `application.yml`
   trae los valores por omisión (`localhost:5432/mira`, usuario y clave `mira`), así que
   clonar y levantar funciona sin configurar nada. Es lo que mide PNF-16.
-- `docker compose up --build` levanta base y aplicación (D28). Para desarrollar se sigue usando
-  `docker compose up -d db` y `./mvnw spring-boot:run`.
+- La configuración de Docker está en `maquinasVirtuales/` (D29). `docker compose -f
+  maquinasVirtuales/docker-compose.yml up --build` levanta base y aplicación (D28); para desarrollar
+  se levanta solo `db` con el mismo `-f` y se usa `./mvnw spring-boot:run`. El `.env` de Compose va
+  en `maquinasVirtuales/.env`.
 
 ---
 

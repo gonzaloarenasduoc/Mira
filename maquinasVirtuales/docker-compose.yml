@@ -1,3 +1,8 @@
+# Configuración de Docker de Mira, en maquinasVirtuales/ según la estructura de repositorio del docente (D29).
+# Se ejecuta desde la raíz del repositorio con -f, o desde esta carpeta. El nombre del proyecto se fija en
+# "mira" para que la red y los volúmenes se llamen igual que antes de mover el archivo.
+name: mira
+
 services:
   db:
     image: postgres:16
@@ -16,10 +21,13 @@ services:
       timeout: 5s
       retries: 5
 
-  # Aplicacion (D28). `docker compose up --build` levanta la base y la aplicacion; para
-  # desarrollar se sigue usando `docker compose up -d db` y ./mvnw spring-boot:run.
+  # Aplicacion (D28). `docker compose -f maquinasVirtuales/docker-compose.yml up --build` levanta la
+  # base y la aplicacion; para desarrollar se levanta solo `db` y se usa ./mvnw spring-boot:run.
+  # El contexto de construccion es la raiz del repositorio (pom.xml y src/).
   app:
-    build: .
+    build:
+      context: ..
+      dockerfile: maquinasVirtuales/Dockerfile
     image: mira-app
     container_name: mira-app
     depends_on:

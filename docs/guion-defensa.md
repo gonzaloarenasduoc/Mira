@@ -102,8 +102,8 @@ El texto de cada lámina también está en las notas del orador de la presentaci
 1. En el PC que se proyecta, levantar el sistema desde cero con los datos de demostración. Las fechas de los datos se
    ajustan al día de la carga, así que conviene cargarlos el mismo día:
    ```bash
-   docker compose down -v
-   docker compose up --build -d
+   docker compose -f maquinasVirtuales/docker-compose.yml down -v
+   docker compose -f maquinasVirtuales/docker-compose.yml up --build -d
    docs/demo/cargar-demo.sh docker
    ```
 2. Abrir `http://localhost:8080` en Chrome a pantalla completa (F11), con el zoom en 100 %, y silenciar las notificaciones.
