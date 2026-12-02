@@ -229,8 +229,10 @@ En `semana-16` (pull request #38) quedan:
   individuales de la Fase 1 quedan como `Apellido_Nombre_...`. Los documentos ya entregados que
   mencionan los nombres anteriores no se modifican.
 - Las retrospectivas de los sprints 4 y 5 dejan de ser borrador al aprobarse el pull request #38.
-Pendiente de los integrantes: las planillas de evaluación de avance y final de la Fase 2 y la de la
-Fase 3, si el docente las envió, y las actas de retrospectiva firmadas por el docente, si las tienen.
+- `docs/actas/Acta_Control_de_Avance_2026_10_08.docx`: acta de la Retrospectiva Semana 07, que faltaba en
+  el repositorio. Con ella están las cuatro retrospectivas entregadas en el AVA (semanas 7, 9, 11 y 13).
+Las planillas de evaluación de la Fase 2 y de la Fase 3 no se recibieron por correo (02-12): no hay
+nada que subir mientras el docente no las envíe.
 
 **Defensa final (26-11):** el docente pidió, para la defensa del 9 o 10 de diciembre, 12 minutos de
 presentación con problema, producto, vínculo con el perfil de egreso, vínculo individual con el
