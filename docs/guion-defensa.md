@@ -91,7 +91,7 @@ El texto de cada lámina también está en las notas del orador de la presentaci
 
 ### 10 · Perseverancia · Gonzalo (45 s)
 
-> Empezamos este proyecto con una empresa real del rubro, y en el camino la empresa dejó de participar. Podíamos achicar el proyecto; en cambio, con la perseverancia que nos formó Duoc, lo terminamos completo: 30 historias, 105 puntos de función y 219 pruebas.
+> Empezamos este proyecto con una empresa real del rubro, y en el camino la empresa dejó de participar. Podíamos achicar el proyecto, pero si algo nos enseñó Duoc es a ser perseverantes: lo terminamos completo, con 30 historias, 105 puntos de función y 219 pruebas.
 >
 > Y queremos seguir perseverando: ofrecerle Mira a la empresa y aportarle valor con lo que construimos. Ahora se lo mostramos funcionando.
 
