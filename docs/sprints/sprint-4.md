@@ -15,7 +15,7 @@ con el pull request #33.
 | HU-15 · Registrar el retorno de un equipo arrendado | #14 | 5 | Joaquín (servicios) y Gonzalo (vistas) | Terminada e integrada (PR #21) |
 | HU-16 · Alertas de retorno próximo o vencido | #15 | 5 | Gonzalo (vistas) y Joaquín (servicios) | Terminada e integrada (PR #21) |
 | HU-17 · Consultar los arriendos y su total | #16 | 3 | Gonzalo | Terminada e integrada (PR #22, D18) |
-| HU-18 · Registrar una venta | #17 | 5 | Joaquín (asignada); la implementó Gonzalo | Terminada e integrada (PR #22, D20) |
+| HU-18 · Registrar una venta | #17 | 5 | Joaquín y Gonzalo, en sesión conjunta | Terminada e integrada (PR #22, D20) |
 | HU-19 · Consultar el historial de operaciones de un cliente | #18 | 3 | Gonzalo | Terminada e integrada (PR #33, D21) |
 | HU-29 · Administrar clientes (agregada, D17) | #20 | 3 | Joaquín (servicios) y Gonzalo (vistas) | Terminada e integrada (PR #21) |
 
@@ -27,7 +27,7 @@ control de avance del 02-11-2026.
 Al cierre del desarrollo había 148 pruebas automatizadas, 14 de ellas de integración contra
 PostgreSQL 16. Evidencias en `docs/evidencias/semana-10/` a `semana-13/`.
 
-## Retrospectiva (borrador por validar con Joaquín en la semana 13)
+## Retrospectiva
 
 **Qué funcionó**
 - El sprint se desarrolló completo una semana antes del plazo, incluida la historia agregada (HU-29).

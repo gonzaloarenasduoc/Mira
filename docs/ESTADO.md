@@ -3,7 +3,7 @@
 Este archivo se actualiza al terminar cada sesión de trabajo. Es lo primero que lee el
 asistente del otro integrante para saber qué está en curso y no pisar nada.
 
-**Última actualización:** 26-11-2026
+**Última actualización:** 02-12-2026
 
 ## Fase actual
 
@@ -50,7 +50,7 @@ preparación de la presentación; no se agregan funcionalidades.
     de Diseño.
   - `Fase 2/Evidencias Grupales/`: guía 2.4 renombrada al nombre exacto del docente e informe
     2.6.
-  - `Fase 2/Evidencias Individules/`: diarios 2.1 con el formato
+  - `Fase 2/Evidencias Individuales/`: diarios 2.1 con el formato
     `Apellido_Nombre_2.1_APT122_DiarioReflexionFase2.docx`. El de Joaquín ya está (el mismo entregado
     el 04-10 en la plataforma); falta el de Gonzalo.
 - Diagramas UML en PlantUML en `docs/diagramas/`, con sus imágenes: casos de uso,
@@ -211,9 +211,26 @@ preparación de la presentación; no se agregan funcionalidades.
 
 | Qué | Quién | Rama | Notas |
 |---|---|---|---|
-| Defensa final (9 o 10 de diciembre) | Gonzalo y Joaquín | `semana-16` | Presentación nueva según el temario del docente (`Fase 3/Evidencias Grupales/Presentacion_Defensa.pptx`) y guion con la demostración en vivo ensayada (`docs/guion-defensa.md`). Falta que ambos la revisen y la ensayen |
+| Defensa final (9 o 10 de diciembre) | Gonzalo y Joaquín | `semana-16` | Presentación nueva según el temario del docente (`Fase 3/Evidencias Grupales/Presentación Final del proyecto (Español).pptx`) y guion con la demostración en vivo ensayada (`docs/guion-defensa.md`). Falta que ambos la revisen y la ensayen |
 
 ## Siguiente
+
+**Entrega de documentación y código (sábado 05-12, 13:00), según la guía "Cómo sobrevivir a mi
+Capstone" (02-12):** todo debe estar en GitHub; quien no lo tenga no puede presentar la defensa (ES4).
+En `semana-16` (pull request #38) quedan:
+- `Fase 2/Evidencias Proyecto/Documento 03- Sprint Backlog.docx`, el documento ágil que faltaba, armado
+  desde `docs/sprints/`.
+- `Fase 2/Evidencias Proyecto/Presentación Proyecto.pptx`, copia de la presentación de la Fase 2 donde la
+  ubica la guía.
+- `Fase 3/Evidencias Grupales/Presentación Final del proyecto (Español).pptx`, con el nombre de la guía.
+- `Fase 3/Evidencias Individuales/`: diarios 3.1 de ambos, con la plantilla del docente, redactados a
+  partir de los diarios 1.2 y 2.1 y de la sección 6 del informe final. Cada uno debe revisar el suyo.
+- La carpeta `Evidencias Individules` pasa a `Evidencias Individuales` (Fases 1 y 2) y los archivos
+  individuales de la Fase 1 quedan como `Apellido_Nombre_...`. Los documentos ya entregados que
+  mencionan los nombres anteriores no se modifican.
+- Las retrospectivas de los sprints 4 y 5 dejan de ser borrador al aprobarse el pull request #38.
+Pendiente de los integrantes: las planillas de evaluación de avance y final de la Fase 2 y la de la
+Fase 3, si el docente las envió, y las actas de retrospectiva firmadas por el docente, si las tienen.
 
 **Defensa final (26-11):** el docente pidió, para la defensa del 9 o 10 de diciembre, 12 minutos de
 presentación con problema, producto, vínculo con el perfil de egreso, vínculo individual con el

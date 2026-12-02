@@ -37,7 +37,7 @@ Al cierre del desarrollo había 219 pruebas automatizadas, 18 de ellas de integr
 PostgreSQL 16. El 12-11 se ejecutó `./mvnw clean verify` con Docker: 219 pruebas, 0 fallas, 0
 omitidas. Evidencias en `docs/evidencias/semana-13/`, capturas 01 a 32 y medición de PNF-02.
 
-## Retrospectiva (borrador por validar con Joaquín)
+## Retrospectiva
 
 **Qué funcionó**
 - El sprint se desarrolló completo en la semana 13, antes de su plazo (semanas 14 y 15), incluida la

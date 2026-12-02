@@ -1,6 +1,6 @@
 # Guion de la defensa del proyecto
 
-Defensa final del 9 o 10 de diciembre, con `Fase 3/Evidencias Grupales/Presentacion_Defensa.pptx`. Sigue el temario del
+Defensa final del 9 o 10 de diciembre, con `Fase 3/Evidencias Grupales/Presentación Final del proyecto (Español).pptx`. Sigue el temario del
 docente: problema, producto, vínculo con el perfil de egreso, vínculo individual con el desarrollo profesional,
 arquitectura y tecnologías, y planificación original con sus cambios y lecciones. Son 12 minutos de presentación
 y, al final, la demostración en vivo de toda la funcionalidad, en máximo 8 minutos. Ambos presentan.
