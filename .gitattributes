@@ -1,0 +1,26 @@
+# Saltos de línea fijos para que el proyecto funcione igual al clonarlo en Linux, macOS y Windows.
+# Sin esto, Git en Windows convierte los scripts a CRLF y bash deja de poder ejecutarlos.
+* text=auto
+
+# Scripts y archivos que leen bash, Docker o psql: siempre LF.
+*.sh            text eol=lf
+mvnw            text eol=lf
+Dockerfile      text eol=lf
+*.dockerignore  text eol=lf
+*.yml           text eol=lf
+*.sql           text eol=lf
+.env.example    text eol=lf
+
+# Scripts de Windows: siempre CRLF.
+*.cmd           text eol=crlf
+
+# Binarios: nunca se tocan.
+*.docx  binary
+*.xlsx  binary
+*.pptx  binary
+*.pdf   binary
+*.png   binary
+*.jpg   binary
+*.mp4   binary
+*.jar   binary
+*.bundle binary

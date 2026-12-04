@@ -66,18 +66,25 @@ Esto se traduce en:
 
 ### Requisitos previos
 
-- **JDK 21** o superior ([Eclipse Temurin](https://adoptium.net) recomendado)
-- **PostgreSQL 16** (o Docker, si se usa la Opción B)
-- **Git**
+| Opción | Qué se necesita |
+|---|---|
+| A — Entorno local | Git, **JDK 21** o superior ([Eclipse Temurin](https://adoptium.net)) y **PostgreSQL 16** |
+| B — Base en Docker | Git, JDK 21 y **Docker** |
+| C — Todo en Docker | Git y **Docker** (en Windows, Docker Desktop) |
 
 > No es necesario instalar Maven: el repositorio incluye el *Maven Wrapper* (`mvnw`).
+
+Los comandos funcionan igual en **Linux, macOS y Windows**. En Windows se ejecutan en **Git Bash**,
+que viene con [Git para Windows](https://git-scm.com/download/win): clic derecho en la carpeta del
+proyecto, *Open Git Bash here*. El archivo `.gitattributes` mantiene los saltos de línea correctos en
+cualquier sistema, así que no hace falta configurar nada al clonar.
 
 ### Opción A — Entorno local
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/<usuario>/mira.git
-cd mira
+git clone https://github.com/gonzaloarenasduoc/Mira.git
+cd Mira
 
 # 2. Crear la base de datos
 createdb mira        # o mediante pgAdmin
@@ -104,8 +111,8 @@ Evita instalar PostgreSQL: el contenedor levanta la base y la aplicación se eje
 wrapper de Maven.
 
 ```bash
-git clone https://github.com/<usuario>/mira.git
-cd mira
+git clone https://github.com/gonzaloarenasduoc/Mira.git
+cd Mira
 docker compose -f maquinasVirtuales/docker-compose.yml up -d db
 ./mvnw spring-boot:run          # Windows: .\mvnw.cmd spring-boot:run
 ```
@@ -116,26 +123,40 @@ Solo requiere Docker. Construye la imagen de la aplicación desde el código y l
 base de datos (D28):
 
 ```bash
-git clone https://github.com/<usuario>/mira.git
-cd mira
-docker compose -f maquinasVirtuales/docker-compose.yml up --build       # la primera vez tarda unos minutos
+# 1. Clonar el repositorio
+git clone https://github.com/gonzaloarenasduoc/Mira.git
+cd Mira
+
+# 2. Construir la imagen y levantar la base y la aplicación (la primera vez tarda varios minutos
+#    y necesita internet; después, `up -d` sin --build levanta en segundos y sin conexión)
+docker compose -f maquinasVirtuales/docker-compose.yml up --build -d
+
+# 3. (Opcional) Ver el arranque; la aplicación está lista con "Started MiraApplication" (Ctrl+C para salir)
+docker compose -f maquinasVirtuales/docker-compose.yml logs -f app
+
+# 4. (Opcional) Cargar los datos de demostración; el script espera solo a que la aplicación termine de arrancar
+bash docs/demo/cargar-demo.sh docker
 ```
 
-La aplicación queda en `http://localhost:8080` con el usuario inicial de más arriba. Los documentos
+La aplicación queda en `http://localhost:8080` con el usuario inicial de más arriba (o con los
+usuarios de la demostración, si se cargaron sus datos). Los documentos
 adjuntos se guardan en el volumen `mira-uploads` y la base en `mira-db-data`, así que sobreviven a
 `docker compose down`; con `down -v` se borran ambos y el sistema queda vacío. Toda la configuración
 de Docker (`docker-compose.yml`, `Dockerfile` y `.env.example`) está en
 [`maquinasVirtuales/`](maquinasVirtuales/README.md); si se quieren otras credenciales para la base, se
 copia `maquinasVirtuales/.env.example` como `maquinasVirtuales/.env`.
 
-> El puerto 5432 debe estar libre: si ya tienes PostgreSQL instalado, detenlo antes o usa la
-> opción A.
+> Los puertos 5432 y 8080 deben estar libres: si ya tienes PostgreSQL instalado, detenlo antes
+> (en Ubuntu, `sudo systemctl stop postgresql`; en Windows, desde *Servicios*) o usa la opción A.
+> Para detener el sistema: `docker compose -f maquinasVirtuales/docker-compose.yml down`.
 
 ### Datos de demostración
 
 Para presentar el sistema con seis meses de operación (equipos, arriendos vigentes y vencidos,
-ventas, documentos y capacitaciones), sobre una base vacía: `docs/demo/cargar-demo.sh docker` o
-`docs/demo/cargar-demo.sh local`. Detalle en [`docs/demo/README.md`](docs/demo/README.md).
+ventas, documentos y capacitaciones), sobre una base vacía: `bash docs/demo/cargar-demo.sh docker` o
+`bash docs/demo/cargar-demo.sh local`. Para volver a empezar: `docker compose -f maquinasVirtuales/docker-compose.yml down -v`, levantar de nuevo y
+volver a cargar. Las fechas se ajustan al día de la carga, así que para una presentación conviene
+cargarlos ese mismo día. Detalle en [`docs/demo/README.md`](docs/demo/README.md).
 
 ### Variables de entorno
 

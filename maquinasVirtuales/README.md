@@ -19,4 +19,5 @@ docker compose -f maquinasVirtuales/docker-compose.yml down -v         # detener
 ```
 
 También funcionan sin `-f` desde esta carpeta (`cd maquinasVirtuales && docker compose up --build -d`).
-Los datos de demostración se cargan con `docs/demo/cargar-demo.sh docker`.
+Los datos de demostración se cargan con `bash docs/demo/cargar-demo.sh docker`. En Windows, todos estos
+comandos se ejecutan en Git Bash.

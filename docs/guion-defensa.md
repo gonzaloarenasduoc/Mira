@@ -104,7 +104,7 @@ El texto de cada lámina también está en las notas del orador de la presentaci
    ```bash
    docker compose -f maquinasVirtuales/docker-compose.yml down -v
    docker compose -f maquinasVirtuales/docker-compose.yml up --build -d
-   docs/demo/cargar-demo.sh docker
+   bash docs/demo/cargar-demo.sh docker
    ```
 2. Abrir `http://localhost:8080` en Chrome a pantalla completa (F11), con el zoom en 100 %, y silenciar las notificaciones.
 3. Tener a mano un PDF para adjuntar como factura: sirve cualquiera de `docs/demo/archivos/1/`.

@@ -27,14 +27,15 @@ Sobre una base **vacía** (el script se detiene si ya hay bodegas):
 # Con todo en Docker (opción C del README)
 docker compose -f maquinasVirtuales/docker-compose.yml down -v     # solo si ya había datos
 docker compose -f maquinasVirtuales/docker-compose.yml up --build -d
-docs/demo/cargar-demo.sh docker
+bash docs/demo/cargar-demo.sh docker
 
 # Con la base en Docker o local y la aplicación con ./mvnw spring-boot:run (opciones A y B)
-docs/demo/cargar-demo.sh local
+bash docs/demo/cargar-demo.sh local
 ```
 
-Para volver al estado inicial durante una presentación basta con repetir la secuencia: la carga
-tarda unos segundos.
+El script espera solo a que la aplicación termine de crear las tablas, así que puede ejecutarse
+apenas se levanta el sistema. Funciona igual en Linux, macOS y en Git Bash de Windows. Para volver al
+estado inicial durante una presentación basta con repetir la secuencia: la carga tarda unos segundos.
 
 Ningún dato corresponde a personas ni empresas reales. Estos datos no se cargan nunca en un
 ambiente real.
