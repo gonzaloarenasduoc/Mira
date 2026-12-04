@@ -215,6 +215,12 @@ preparación de la presentación; no se agregan funcionalidades.
 
 ## Siguiente
 
+**Informe final con el nombre de la guía (04-12):** el archivo
+`Fase 2/Evidencias Grupales/2.6_GuiaEstudiante_Fase 2_Informe Final Proyecto APT.docx`, que la guía
+pide como informe final, tenía la versión de octubre. Ahora tiene el informe final corregido del 16-11
+(el mismo que se subió al AVA como `Informe_Final_Proyecto_APT.docx`), y ese nombre deja de existir. La
+versión de octubre queda en el historial de Git.
+
 **Estructura del repositorio igual al ejemplo del docente (02-12, D29, rama `semana-17`):** `LICENSE`
 (GNU GPL v3), toda la configuración de Docker en `maquinasVirtuales/` y los documentos ágiles en
 `Fase 2/Evidencias Proyecto (version Agil)/`. Los nombres que difieren entre el ejemplo y la guía
