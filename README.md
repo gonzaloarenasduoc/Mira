@@ -266,14 +266,17 @@ consolidada por bodega con la fecha de retorno de los equipos arrendados (histor
 
 | Dónde | Qué hay |
 |---|---|
-| `Fase 1/`, `Fase 2/`, `Fase 3/` | Evidencias de cada fase según la guía del docente; los documentos ágiles de la Fase 2 están en `Fase 2/Evidencias Proyecto (version Agil)/` |
+| `Fase 1/`, `Fase 2/`, `Fase 3/` | Evidencias de cada fase según la guía del docente; los documentos ágiles de la Fase 2 están en `Fase 2/Evidencias Proyecto (version Agil)/` y la presentación final, en `Fase 3/Evidencias Grupales/` |
 | `src/` | Código fuente (`src/main`) y pruebas automatizadas (`src/test`) |
 | `maquinasVirtuales/` | Configuración de Docker: `docker-compose.yml`, `Dockerfile` y `.env.example` (D28 y D29) |
+| `Demo/` | Videos de demostración del sistema, de `Demo_v2` a `Demo_v5` (con subtítulos en `Demo_v5.srt`) |
 | `LICENSE` | Licencia del proyecto: GNU GPL v3 |
-| `Fase 3/` | Presentación de la defensa final |
-| `docs/` | Documentación técnica: modelo de datos, arquitectura, convenciones, decisiones y casos de prueba |
+| `docs/` | Documentación técnica que respalda los entregables: modelo de datos, arquitectura, convenciones, decisiones (D01 a D29), casos de prueba y su matriz |
+| `docs/actas/` | Actas de control de avance; las de las semanas 7, 9, 11 y 13 son las retrospectivas entregadas |
+| `docs/sprints/` | Sprint Backlog y retrospectiva de cada sprint |
 | `docs/diagramas/` | Diagramas UML en PlantUML |
-| `docs/evidencias/semana-08/`, `semana-09/` | Capturas del sistema funcionando y mediciones |
+| `docs/evidencias/` | Capturas del sistema funcionando y mediciones, de la semana 8 a la 14 |
+| `docs/demo/` | Datos de demostración y el script que los carga |
 | `docs/ESTADO.md` | Qué está terminado, en curso y pendiente |
 
 ---
