@@ -225,9 +225,15 @@ versión de octubre queda en el historial de Git.
 (GNU GPL v3), toda la configuración de Docker en `maquinasVirtuales/` y los documentos ágiles en
 `Fase 2/Evidencias Proyecto (version Agil)/`. Los nombres que difieren entre el ejemplo y la guía
 siguen la guía. Probado: la base levanta desde la nueva ubicación con los mismos volúmenes, y el
-contexto de construcción solo lleva `pom.xml` y `src/`. La imagen completa no se pudo construir en
-este entorno porque Docker Hub limitó las descargas (429): conviene que uno de los dos ejecute
-`docker compose -f maquinasVirtuales/docker-compose.yml up --build -d` en su equipo antes del 05-12.
+contexto de construcción solo lleva `pom.xml` y `src/`.
+
+**Levantamiento probado en Ubuntu (04-12, Gonzalo):** con la rama `semana-17-arranque` (pull request
+#41), `docker compose -f maquinasVirtuales/docker-compose.yml up --build -d` construyó la imagen en
+74 s, la base y la aplicación levantaron y `bash docs/demo/cargar-demo.sh docker` cargó los datos de
+demostración. Si el equipo tiene PostgreSQL instalado, el puerto 5432 queda ocupado: hay que
+detenerlo antes (`sudo systemctl stop postgresql` en Ubuntu; desde *Servicios* en Windows). En Windows
+los comandos se ejecutan en Git Bash; `.gitattributes` mantiene los scripts con saltos de línea LF.
+Falta probarlo una vez en el equipo Windows de la defensa.
 
 **Entrega de documentación y código (sábado 05-12, 13:00), según la guía "Cómo sobrevivir a mi
 Capstone" (02-12):** todo debe estar en GitHub; quien no lo tenga no puede presentar la defensa (ES4).
