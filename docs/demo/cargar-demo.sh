@@ -1,16 +1,17 @@
 #!/usr/bin/env bash
 # Carga los datos de demostración sobre una base recién creada (V1 a V3 aplicadas, sin datos).
 #
-#   docs/demo/cargar-demo.sh docker   # sistema levantado con `docker compose up --build`
-#   docs/demo/cargar-demo.sh local    # base local o `docker compose up -d db` + ./mvnw spring-boot:run
+#   docs/demo/cargar-demo.sh docker   # sistema levantado con maquinasVirtuales/docker-compose.yml (up --build)
+#   docs/demo/cargar-demo.sh local    # base local, o solo `db` en Docker + ./mvnw spring-boot:run
 #
-# Para empezar de cero: `docker compose down -v` (docker) o borrar y recrear la base (local), levantar
+# Para empezar de cero: `docker compose -f maquinasVirtuales/docker-compose.yml down -v` (docker) o borrar y recrear la base (local), levantar
 # la aplicación una vez para que Flyway cree el esquema, y volver a ejecutar este script.
 set -euo pipefail
 
 modo="${1:-docker}"
 dir="$(cd "$(dirname "$0")" && pwd)"
 archivos="$dir/archivos/1"
+compose=(docker compose -f "$dir/../../maquinasVirtuales/docker-compose.yml")
 
 # psql recibe el tamaño de cada PDF para guardarlo como lo haría la aplicación.
 tamano() { wc -c < "$archivos/$1" | tr -d ' '; }
@@ -24,10 +25,10 @@ variables=(
 
 case "$modo" in
     docker)
-        docker compose exec -T db psql -q -U "${DB_USER:-mira}" -d mira "${variables[@]}" -f - < "$dir/datos-demo.sql"
-        docker compose exec -T app mkdir -p /data/uploads/1
+        "${compose[@]}" exec -T db psql -q -U "${DB_USER:-mira}" -d mira "${variables[@]}" -f - < "$dir/datos-demo.sql"
+        "${compose[@]}" exec -T app mkdir -p /data/uploads/1
         for f in "$archivos"/*.pdf; do
-            docker compose cp "$f" "app:/data/uploads/1/$(basename "$f")"
+            "${compose[@]}" cp "$f" "app:/data/uploads/1/$(basename "$f")"
         done
         ;;
     local)

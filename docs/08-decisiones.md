@@ -487,5 +487,33 @@ instalado. Usar el perfil `demo` en Compose, porque la cookie `Secure` rompe la 
 
 ---
 
+## D29 · Estructura del repositorio según el ejemplo del docente
+
+**Fecha.** 02-12-2026.
+
+**Decisión.** El repositorio sigue la estructura del repositorio de ejemplo del docente
+(github.com/FelipeKraussDOUC/capstone_2026_duoc_alameda), con los nombres de archivos de su guía
+"Cómo sobrevivir a mi Capstone":
+- Toda la configuración de Docker vive en `maquinasVirtuales/`: `docker-compose.yml`, `Dockerfile`,
+  `Dockerfile.dockerignore` y `.env.example`. Los comandos se ejecutan desde la raíz con
+  `docker compose -f maquinasVirtuales/docker-compose.yml`. El contexto de construcción sigue siendo
+  la raíz (`pom.xml` y `src/`) y el proyecto de Compose se llama `mira`, así que la red y los
+  volúmenes conservan sus nombres.
+- El código fuente sigue en `src/`, como pide el ejemplo; `pom.xml` y el wrapper quedan en la raíz
+  porque Maven los necesita junto a `src/`.
+- `LICENSE` en la raíz, con la licencia GNU GPL v3, la misma del ejemplo.
+- Los documentos ágiles de la Fase 2 quedan en `Fase 2/Evidencias Proyecto (version Agil)/`.
+- Donde el ejemplo y la guía difieren en un nombre, se sigue la guía (`Evidencias Individuales`,
+  `Apellido_Nombre_...`, `Presentación Final del proyecto (Español).pptx`).
+
+**Motivo.** El docente pidió entregar la documentación y el código vía GitHub siguiendo su ejemplo,
+y que todo lo de Docker esté en `maquinasVirtuales/`. La guía evalúa la estructura y los nombres
+solicitados.
+
+**Descartado.** Dejar un `docker-compose.yml` en la raíz que incluya el de `maquinasVirtuales/`:
+duplica la configuración y contradice que todo lo de Docker esté en esa carpeta.
+
+---
+
 > Agrega acá toda decisión nueva que afecte al otro integrante. Si Claude Code propone algo
 > que contradice una decisión registrada, debe advertirlo en vez de aplicarlo.

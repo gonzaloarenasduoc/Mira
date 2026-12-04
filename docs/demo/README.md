@@ -25,8 +25,8 @@ Sobre una base **vacía** (el script se detiene si ya hay bodegas):
 
 ```bash
 # Con todo en Docker (opción C del README)
-docker compose down -v            # solo si ya había datos
-docker compose up --build -d
+docker compose -f maquinasVirtuales/docker-compose.yml down -v     # solo si ya había datos
+docker compose -f maquinasVirtuales/docker-compose.yml up --build -d
 docs/demo/cargar-demo.sh docker
 
 # Con la base en Docker o local y la aplicación con ./mvnw spring-boot:run (opciones A y B)

@@ -1,5 +1,7 @@
 # Imagen de Mira (D28). Dos etapas: la primera compila con Maven y la segunda solo ejecuta el
-# .jar, sin Maven ni el código fuente. Se construye con `docker compose up --build`.
+# .jar, sin Maven ni el código fuente. Se construye con
+# `docker compose -f maquinasVirtuales/docker-compose.yml up --build`; el contexto es la raíz del repositorio
+# y lo que no entra al contexto está en Dockerfile.dockerignore, junto a este archivo.
 
 # --- Etapa 1: construcción -------------------------------------------------------------
 FROM maven:3.9-eclipse-temurin-21 AS construccion
