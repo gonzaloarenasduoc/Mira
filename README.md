@@ -189,7 +189,7 @@ java -jar target/mira-0.0.1-SNAPSHOT.jar
 | Joaquín Romero | Líder de proyecto · Modelo de datos, entidades JPA y capa de servicios |
 | Gonzalo Arenas | Controladores, vistas Thymeleaf, panel de indicadores y documentación |
 
-Ambos integrantes participan en el levantamiento de requerimientos con la contraparte, en las pruebas y en la validación de los entregables.
+Ambos integrantes participan en las pruebas, en la revisión cruzada de cada integración y en la validación de los entregables.
 
 ---
 
@@ -197,10 +197,10 @@ Ambos integrantes participan en el levantamiento de requerimientos con la contra
 
 El equipo trabaja bajo un enfoque **ágil basado en Scrum**, adaptado al calendario de la asignatura.
 
-- **Backlog por épicas.** El alcance se organiza en 9 épicas dimensionadas mediante *Poker Planning*, expresadas en puntos de función (100 PF en total) y distribuidas entre las semanas 5 y 14.
+- **Backlog por épicas.** El alcance se organiza en 9 épicas dimensionadas mediante *Poker Planning*, expresadas en puntos de función (100 PF iniciales y 105 PF al agregar HU-29 y HU-30, decisiones D17 y D25) y distribuidas entre las semanas 5 y 14.
 - **Iteraciones quincenales.** Cada iteración cierra con una funcionalidad demostrable.
 - **Tablero Kanban en GitHub Projects**, con las columnas `Backlog → En progreso → En revisión → Hecho`.
-- **Reuniones de sincronización** dos veces por semana entre los integrantes, y reuniones de validación con la contraparte en los hitos de monitoreo (semanas 6, 11 y 17).
+- **Reuniones de sincronización** dos veces por semana entre los integrantes y **actas de control de avance** semanales con el docente (`docs/actas/`). La empresa contraparte participó al inicio y luego dejó de hacerlo; los vacíos de información quedaron como supuestos de diseño declarados, con el acuerdo del docente.
 - **Flujo de trabajo en Git:** rama `main` estable y, desde la semana 8, una rama por semana (`semana-08`, `semana-09`…) que se integra mediante *pull request* con revisión del otro integrante (decisión D11).
 - **Convención de commits:** `feat:`, `fix:`, `docs:`, `test:`, `refactor:`.
 
@@ -275,15 +275,21 @@ Cada paquete de dominio contiene sus propias clases `entity`, `repository`, `ser
 
 ## 7. Estado del proyecto
 
-🚧 En desarrollo — Fase 2 (semanas 5 a 15).
+✅ **Terminado.** Fase 3 (semanas 16 a 18): cierre, documentación final y defensa.
 
-**Sprint 2 terminado (semana 8):** inicio de sesión con roles, menú y permisos según la matriz de
-la empresa, administración de usuarios y bodegas, y registro de equipos por número de serie con
-listado filtrado y ficha con historial (historias HU-01 a HU-08).
+- **Alcance:** las 30 historias del Product Backlog (105 PF en 9 épicas) están implementadas e
+  integradas en `main`, en cinco sprints.
+- **Pruebas:** 219 pruebas automatizadas sin fallas, 18 de ellas de integración contra PostgreSQL 16
+  (Testcontainers), y 84,6 % de cobertura en la capa de servicios. Los 14 casos funcionales se
+  cumplen; de los 16 no funcionales se cumplen 12, dos en parte y dos quedan pendientes de una prueba
+  con personas ajenas al proyecto ([`docs/12-matriz-pruebas.md`](docs/12-matriz-pruebas.md)).
+- **Implantación:** Docker Compose levanta la base y la aplicación con un solo comando
+  ([`maquinasVirtuales/`](maquinasVirtuales/README.md)), con datos de demostración de seis meses de
+  operación.
+- **Trabajo futuro:** desplegar el mismo Compose en un servidor en la nube con HTTPS y validar el
+  sistema con usuarios de la empresa.
 
-**Sprint 3 implementado (semana 9, en revisión):** traslados entre bodegas con salida y llegada,
-historial de traslados, búsqueda por serie, marca o modelo, y consulta de disponibilidad
-consolidada por bodega con la fecha de retorno de los equipos arrendados (historias HU-09 a HU-13).
+### Dónde está cada cosa
 
 | Dónde | Qué hay |
 |---|---|
