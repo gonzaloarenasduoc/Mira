@@ -215,6 +215,11 @@ preparación de la presentación; no se agregan funcionalidades.
 
 ## Siguiente
 
+**Plan de pruebas como documento (05-12):** `Fase 2/Evidencias Proyecto/Documento 06- Plan de Pruebas.docx`
+reúne en un solo documento formal la estrategia y los niveles de prueba, las reglas críticas, el entorno, los
+criterios de aceptación, los 30 casos (`docs/10-casos-de-prueba.md`) y su matriz de resultados
+(`docs/12-matriz-pruebas.md`). Los `.md` siguen siendo la fuente; el documento no agrega casos nuevos.
+
 **Control de avance 4 firmado por el docente (recibido el 04-12):** evaluación del avance al 100 %, sin
 observaciones. Junto con el control de avance 3 y la presentación conforma la evaluación sumativa 3. El
 acta firmada está en `docs/actas/Acta_Control_de_Avance_4_firmada.pdf`. Su acuerdo anterior pedía que la
