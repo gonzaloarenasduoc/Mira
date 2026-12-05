@@ -13,3 +13,6 @@ planificación, observaciones y control de acuerdos.
 | [Acta_Control_de_Avance_2026_11_16.docx](Acta_Control_de_Avance_2026_11_16.docx) | 13 |
 
 Las de las semanas 7, 9, 11 y 13 son las retrospectivas entregadas en el AVA (Retrospectiva Semana 07, 09, 11 y 13).
+
+El acta del control de avance 4, firmada por el docente el 29-11-2026, está en
+[Acta_Control_de_Avance_4_firmada.pdf](Acta_Control_de_Avance_4_firmada.pdf): evaluación del avance al 100 %.

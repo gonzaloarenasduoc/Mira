@@ -502,7 +502,9 @@ instalado. Usar el perfil `demo` en Compose, porque la cookie `Secure` rompe la 
 - El código fuente sigue en `src/`, como pide el ejemplo; `pom.xml` y el wrapper quedan en la raíz
   porque Maven los necesita junto a `src/`.
 - `LICENSE` en la raíz, con la licencia GNU GPL v3, la misma del ejemplo.
-- Los documentos ágiles de la Fase 2 quedan en `Fase 2/Evidencias Proyecto (version Agil)/`.
+- Los documentos ágiles de la Fase 2 quedan en `Fase 2/Evidencias Proyecto/`, como acordó el docente en el
+  control de avance 4 (acta firmada en `docs/actas/Acta_Control_de_Avance_4_firmada.pdf`). Ese acuerdo
+  prevalece sobre el nombre "(version Agil)" del repositorio de ejemplo.
 - Donde el ejemplo y la guía difieren en un nombre, se sigue la guía (`Evidencias Individuales`,
   `Apellido_Nombre_...`, `Presentación Final del proyecto (Español).pptx`).
 

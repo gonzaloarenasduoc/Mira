@@ -215,6 +215,13 @@ preparación de la presentación; no se agregan funcionalidades.
 
 ## Siguiente
 
+**Control de avance 4 firmado por el docente (recibido el 04-12):** evaluación del avance al 100 %, sin
+observaciones. Junto con el control de avance 3 y la presentación conforma la evaluación sumativa 3. El
+acta firmada está en `docs/actas/Acta_Control_de_Avance_4_firmada.pdf`. Su acuerdo anterior pedía que la
+carpeta se llamara `Fase 2/Evidencias Proyecto`, sin "(version Agil)": el 05-12 se devolvió a ese nombre,
+que se había cambiado el 02-12 para copiar el repositorio de ejemplo. El docente pidió subir todas las
+actas de control de avance al AVA como retrospectiva.
+
 **Informe final con el nombre de la guía (04-12):** el archivo
 `Fase 2/Evidencias Grupales/2.6_GuiaEstudiante_Fase 2_Informe Final Proyecto APT.docx`, que la guía
 pide como informe final, tenía la versión de octubre. Ahora tiene el informe final corregido del 16-11
@@ -238,9 +245,9 @@ Falta probarlo una vez en el equipo Windows de la defensa.
 **Entrega de documentación y código (sábado 05-12, 13:00), según la guía "Cómo sobrevivir a mi
 Capstone" (02-12):** todo debe estar en GitHub; quien no lo tenga no puede presentar la defensa (ES4).
 En `semana-16` (pull request #38) quedan:
-- `Fase 2/Evidencias Proyecto (version Agil)/Documento 03- Sprint Backlog.docx`, el documento ágil que faltaba, armado
+- `Fase 2/Evidencias Proyecto/Documento 03- Sprint Backlog.docx`, el documento ágil que faltaba, armado
   desde `docs/sprints/`.
-- `Fase 2/Evidencias Proyecto (version Agil)/Presentación Proyecto.pptx`, copia de la presentación de la Fase 2 donde la
+- `Fase 2/Evidencias Proyecto/Presentación Proyecto.pptx`, copia de la presentación de la Fase 2 donde la
   ubica la guía.
 - `Fase 3/Evidencias Grupales/Presentación Final del proyecto (Español).pptx`, con el nombre de la guía.
 - `Fase 3/Evidencias Individuales/`: diarios 3.1 de ambos, con la plantilla del docente, redactados a

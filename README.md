@@ -293,7 +293,7 @@ Cada paquete de dominio contiene sus propias clases `entity`, `repository`, `ser
 
 | Dónde | Qué hay |
 |---|---|
-| `Fase 1/`, `Fase 2/`, `Fase 3/` | Evidencias de cada fase según la guía del docente; los documentos ágiles de la Fase 2 están en `Fase 2/Evidencias Proyecto (version Agil)/` y la presentación final, en `Fase 3/Evidencias Grupales/` |
+| `Fase 1/`, `Fase 2/`, `Fase 3/` | Evidencias de cada fase según la guía del docente; los documentos ágiles de la Fase 2 están en `Fase 2/Evidencias Proyecto/` y la presentación final, en `Fase 3/Evidencias Grupales/` |
 | `src/` | Código fuente (`src/main`) y pruebas automatizadas (`src/test`) |
 | `maquinasVirtuales/` | Configuración de Docker: `docker-compose.yml`, `Dockerfile` y `.env.example` (D28 y D29) |
 | `Demo/` | Videos de demostración del sistema, de `Demo_v2` a `Demo_v5` (con subtítulos en `Demo_v5.srt`) |
