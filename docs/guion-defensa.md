@@ -1,14 +1,16 @@
 # Guion de la defensa del proyecto
 
-Defensa final del 9 o 10 de diciembre, con `Fase 3/Evidencias Grupales/Presentación Final del proyecto (Español).pptx`. Sigue el temario del
-docente: problema, producto, vínculo con el perfil de egreso, vínculo individual con el desarrollo profesional,
-arquitectura y tecnologías, y planificación original con sus cambios y lecciones. Son 12 minutos de presentación
-y, al final, la demostración en vivo de toda la funcionalidad, en máximo 8 minutos. Ambos presentan.
+Defensa final del 9 o 10 de diciembre, con `Fase 3/Evidencias Grupales/Presentación Final del proyecto (Español).pptx`.
+Sigue el temario del docente: problema, producto, vínculo con el perfil de egreso, vínculo individual con el desarrollo
+profesional, arquitectura y tecnologías, y planificación original con sus cambios y lecciones. Agrega una lámina de
+objetivos y su cumplimiento, que responde a los indicadores de la rúbrica (relevancia, objetivos, metodología y
+evidencias). Son 12 minutos de presentación y, al final, la demostración en vivo de toda la funcionalidad, en máximo
+8 minutos. Ambos presentan. La parte en inglés no aplica: el docente la eliminó.
 
-**Reparto:** Gonzalo presenta el problema, el producto, la planificación, las lecciones y el cierre (láminas 1 a 3 y
-8 a 10). Joaquín presenta el perfil de egreso, la arquitectura y el modelo de datos (láminas 4 a 7). La lámina 5 la
-comparten: cada uno habla de su propio desarrollo profesional. En la demostración, Joaquín muestra los roles de
-administrador y encargado de bodega, y Gonzalo los de vendedor y jefatura.
+**Reparto:** Gonzalo presenta el problema, el producto, los objetivos, la planificación, las lecciones y el cierre
+(láminas 1 a 4 y 9 a 11). Joaquín presenta el perfil de egreso, la arquitectura y el modelo de datos (láminas 5 a 8).
+La lámina 6 la comparten: cada uno habla de su propio desarrollo profesional. En la demostración, Joaquín muestra los
+roles de administrador y encargado de bodega, y Gonzalo los de vendedor y jefatura.
 
 El texto de cada lámina también está en las notas del orador de la presentación.
 
@@ -17,17 +19,18 @@ El texto de cada lámina también está en las notas del orador de la presentaci
 | # | Lámina | Expone | Tiempo | Acumulado |
 |---|---|---|---|---|
 | 1 | Portada | Gonzalo | 20 s | 0:20 |
-| 2 | El problema | Gonzalo | 1 min 15 s | 1:35 |
-| 3 | El producto | Gonzalo | 1 min 15 s | 2:50 |
-| 4 | Vínculo con el perfil de egreso | Joaquín | 1 min 30 s | 4:20 |
-| 5 | El proyecto y nuestro desarrollo profesional | Joaquín y Gonzalo | 1 min 40 s | 6:00 |
-| 6 | Arquitectura y tecnologías | Joaquín | 1 min 30 s | 7:30 |
-| 7 | Modelo de datos: lo que nos diferencia | Joaquín | 1 min 15 s | 8:45 |
-| 8 | Planificación original y real | Gonzalo | 1 min 15 s | 10:00 |
-| 9 | Cambios y lecciones | Gonzalo | 1 min | 11:00 |
-| 10 | Perseverancia | Gonzalo | 45 s | 11:45 |
-| 11 | Demostración en vivo | Joaquín y Gonzalo | 8 min | 19:45 |
-| 12 | Gracias y preguntas | Gonzalo | — | — |
+| 2 | El problema | Gonzalo | 1 min | 1:20 |
+| 3 | El producto | Gonzalo | 1 min | 2:20 |
+| 4 | Objetivos y su cumplimiento | Gonzalo | 1 min 15 s | 3:35 |
+| 5 | Vínculo con el perfil de egreso | Joaquín | 1 min 30 s | 5:05 |
+| 6 | El proyecto y nuestro desarrollo profesional | Joaquín y Gonzalo | 1 min 40 s | 6:45 |
+| 7 | Arquitectura y tecnologías | Joaquín | 1 min 15 s | 8:00 |
+| 8 | Modelo de datos: lo que nos diferencia | Joaquín | 1 min | 9:00 |
+| 9 | Planificación original y real | Gonzalo | 1 min | 10:00 |
+| 10 | Cambios y lecciones | Gonzalo | 1 min | 11:00 |
+| 11 | Perseverancia | Gonzalo | 45 s | 11:45 |
+| 12 | Demostración en vivo | Joaquín y Gonzalo | 8 min | 19:45 |
+| 13 | Gracias y preguntas | Gonzalo | — | — |
 
 ## Texto de cada lámina
 
@@ -35,19 +38,25 @@ El texto de cada lámina también está en las notas del orador de la presentaci
 
 > Buenos días. Somos Gonzalo Arenas y Joaquín Romero, y les presentamos Mira: un sistema web para la trazabilidad de los equipos de geomensura de una empresa que los vende y los arrienda.
 
-### 2 · El problema · Gonzalo (1 min 15 s)
+### 2 · El problema · Gonzalo (1 min)
 
 > Partamos con una pregunta que la empresa recibe todos los días: ¿tienen un GPS RTK disponible para el lunes? Hoy, responderla exige revisar planillas y llamar a cada bodega.
 >
 > El problema de fondo es que la planilla cuenta cantidades y no equipos: dice que hay cinco GPS, pero no cuál está en qué bodega ni si está arrendado. Con varias bodegas no hay una visión común, los retornos vencidos no se detectan y equipos de alto valor quedan inmovilizados. Y sin historial no hay datos para decidir qué comprar.
 
-### 3 · El producto · Gonzalo (1 min 15 s)
+### 3 · El producto · Gonzalo (1 min)
 
 > Mira cambia la unidad de trabajo: cada equipo es una unidad con número de serie, estado y ubicación conocidos en todo momento.
 >
 > Sobre esa base hay seis módulos: inventario en varias bodegas, con traslados; disponibilidad consolidada en una sola pantalla; arriendos y ventas que validan la disponibilidad y controlan los retornos; capacitaciones con los técnicos; documentos de cada operación, e indicadores para la jefatura. Cada uno de los cuatro roles ve solo lo que le corresponde. Al final lo verán funcionando.
 
-### 4 · Vínculo con el perfil de egreso · Joaquín (1 min 30 s)
+### 4 · Objetivos y su cumplimiento · Gonzalo (1 min 15 s)
+
+> Nuestro objetivo general fue gestionar la trazabilidad, la disponibilidad y las operaciones de los equipos, centralizando bodegas, capacitaciones y documentos. Lo trabajamos con Scrum, en cinco sprints, con una definición de terminado que exige una prueba automatizada en cada historia.
+>
+> Cumplimos los cinco objetivos de construcción. El levantamiento se ajustó, porque la empresa dejó de participar, y la validación se cumplió en parte: con pruebas sí, con la empresa no. La evidencia: 30 historias integradas, 219 pruebas sin fallas, 84,6 % de cobertura, los 14 casos funcionales y 12 de los 16 no funcionales. Y las pruebas mejoraron el producto: al botar la base a mitad de un arriendo encontramos una página de error técnica y la corregimos.
+
+### 5 · Vínculo con el perfil de egreso · Joaquín (1 min 30 s)
 
 > El proyecto pone en práctica cuatro competencias del perfil de egreso, encadenadas.
 >
@@ -55,13 +64,13 @@ El texto de cada lámina también está en las notas del orador de la presentaci
 >
 > Están encadenadas porque cada una se apoya en la anterior: sin plan no hay modelo, sin modelo no hay software, y sin pruebas no sabemos si el software cumple.
 
-### 5 · El proyecto y nuestro desarrollo profesional · Joaquín y Gonzalo (1 min 40 s)
+### 6 · El proyecto y nuestro desarrollo profesional · Joaquín y Gonzalo (1 min 40 s)
 
 > Joaquín: Mi interés está en el backend y en el diseño de bases de datos, la parte que sostiene las reglas del negocio. En Mira lo más exigente fue garantizar que un arriendo, el cambio de estado y su movimiento se guarden juntos o no se guarden. El proyecto también me hizo cerrar dos brechas, las pruebas automatizadas y los contenedores, y me enseñó que planificar y controlar es tan técnico como programar. Por eso me proyecto como líder técnico.
 >
 > Gonzalo: Mis intereses están en el desarrollo web y en el análisis de datos. En Mira trabajé las vistas, el panel de indicadores y los documentos, y el panel fue mi puerta de entrada a los datos: convertir el historial de cada equipo en indicadores exige entender cómo se registran. Vengo de la prevención de riesgos y este proyecto consolida mi paso al desarrollo de software. Me proyecto como desarrollador frontend que sigue creciendo en datos.
 
-### 6 · Arquitectura y tecnologías · Joaquín (1 min 30 s)
+### 7 · Arquitectura y tecnologías · Joaquín (1 min 15 s)
 
 > Mira es un monolito modular: una sola aplicación, organizada en ocho módulos por área de negocio que solo se comunican a través de sus servicios. Lo elegimos porque ningún módulo necesita escalar por separado, y un solo despliegue es más simple de operar para una pyme.
 >
@@ -69,7 +78,7 @@ El texto de cada lámina también está en las notas del orador de la presentaci
 >
 > Usamos Java 21 con Spring Boot 4.1 por el tipado estático y el manejo de transacciones, y todo se levanta con Docker Compose: la base y la aplicación con un solo comando.
 
-### 7 · Modelo de datos: lo que nos diferencia · Joaquín (1 min 15 s)
+### 8 · Modelo de datos: lo que nos diferencia · Joaquín (1 min)
 
 > Del modelo de datos destacamos tres decisiones que nos diferencian de una planilla.
 >
@@ -77,19 +86,19 @@ El texto de cada lámina también está en las notas del orador de la presentaci
 >
 > Segundo, el historial es inmutable: cada cambio de estado deja un movimiento que nunca se edita, como un libro contable. Y tercero, la disponibilidad no se guarda, se calcula al consultar, así que nunca queda desactualizada; aun así responde en 0,2 segundos con 500 equipos.
 
-### 8 · Planificación original y real · Gonzalo (1 min 15 s)
+### 9 · Planificación original y real · Gonzalo (1 min)
 
 > Este gráfico compara la planificación original con lo que realmente pasó, en puntos de función pendientes por semana. La línea verde es el plan de la Fase 1; la roja, lo real.
 >
 > El primer sprint, en las semanas 6 y 7, no se cumplió: la línea roja queda plana. Desde ahí formalizamos el proceso y recuperamos el atraso adelantando los sprints 3 y 5. En el camino el alcance creció en cinco puntos, con las historias de clientes y técnicos. Y terminamos el desarrollo en la semana 13, antes de lo planificado.
 
-### 9 · Cambios y lecciones · Gonzalo (1 min)
+### 10 · Cambios y lecciones · Gonzalo (1 min)
 
 > El Sprint 1 no se cumplió porque el plan tenía rangos de semanas y no hitos. Pasamos a sprints con objetivo, demostración y una definición de terminado: un plan necesita hitos verificables.
 >
 > Faltaban dos historias, clientes y técnicos: las agregamos, cada una con su decisión registrada e informada en las actas. Y cuando la empresa dejó de participar, declaramos supuestos de diseño: decidir y dejarlo escrito.
 
-### 10 · Perseverancia · Gonzalo (45 s)
+### 11 · Perseverancia · Gonzalo (45 s)
 
 > Empezamos este proyecto con una empresa real del rubro, y en el camino la empresa dejó de participar. Podíamos achicar el proyecto, pero si algo nos enseñó Duoc es a ser perseverantes: lo terminamos completo, con 30 historias, 105 puntos de función y 219 pruebas.
 >
@@ -99,21 +108,18 @@ El texto de cada lámina también está en las notas del orador de la presentaci
 
 ### Preparación, el mismo día
 
-1. En el PC que se proyecta, levantar el sistema desde cero con los datos de demostración. Las fechas de los datos se
-   ajustan al día de la carga, así que conviene cargarlos el mismo día:
+1. En el PC que se proyecta, levantar el sistema desde cero con los datos de demostración (en Windows, en Git Bash).
+   Las fechas de los datos se ajustan al día de la carga, así que conviene cargarlos el mismo día:
    ```bash
    docker compose -f maquinasVirtuales/docker-compose.yml down -v
-   docker compose -f maquinasVirtuales/docker-compose.yml up --build -d
+   docker compose -f maquinasVirtuales/docker-compose.yml up -d
    bash docs/demo/cargar-demo.sh docker
    ```
 2. Abrir `http://localhost:8080` en Chrome a pantalla completa (F11), con el zoom en 100 %, y silenciar las notificaciones.
 3. Tener a mano un PDF para adjuntar como factura: sirve cualquiera de `docs/demo/archivos/1/`.
 4. Usuarios: `admin@mira.cl`, `bodega@mira.cl`, `vendedor@mira.cl` y `jefatura@mira.cl`; la contraseña es el rol
-   seguido de `123` (`admin123`, `bodega123`, `vendedor123`, `jefatura123`).
+   seguido de `123`.
 5. Dejar abierto, detrás del navegador, `Demo/Demo_v5.mp4` en el minuto 1:33, por si algo falla.
-
-El recorrido se ensayó completo el 26-11-2026 sobre los datos de demostración: los 22 pasos funcionaron y cubren las
-30 historias.
 
 ### Recorrido
 
@@ -143,8 +149,7 @@ El recorrido se ensayó completo el 26-11-2026 sobre los datos de demostración:
 | 7:00 | Gonzalo | Entrar como **jefatura** (jefatura@mira.cl) · **Indicadores** | Retornos vencidos con sus días de atraso (HU-28), equipos por bodega y estado (HU-26) y utilización por período (HU-27). La jefatura solo consulta. |
 | 8:00 | Gonzalo | Volver a la presentación: lámina Gracias | "Muchas gracias; quedamos atentos a sus preguntas." |
 
-Si algo falla (red, Docker o una pantalla que no carga), no se depura en vivo: se pasa al video en el minuto 1:33 y
-se narra encima con el mismo recorrido.
+Si algo falla, no se depura en vivo: se pasa al video en el minuto 1:33 y se narra encima con el mismo recorrido.
 
 ## Preguntas probables
 
